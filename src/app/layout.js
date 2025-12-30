@@ -1,4 +1,5 @@
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "@/components/theme-provider";
 import { DynamicThemeColor } from "@/components/dynamic-theme-color";
 import { ManifestUpdater } from "@/components/manifest-updater";
@@ -58,6 +59,7 @@ export default function RootLayout({ children }) {
             <div className="mobile-container">{children}</div>
           </AuthProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
